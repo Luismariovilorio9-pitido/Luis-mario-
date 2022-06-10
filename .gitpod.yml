@@ -11,7 +11,7 @@ ports:
 
 tasks:
   - init: >
-      bundle install &&
+      BUNDLE_FROZEN=true bundle install &&
       rake db:create &&
       yarn
     command: >
