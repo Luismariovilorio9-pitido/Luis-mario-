@@ -26,6 +26,7 @@ lint-test-job:
   - sleep 10
   - echo "No lint issues found."
 deploy-job:
+  environment: production
   stage: deploy
   script:
   - echo "Deploying application..."
